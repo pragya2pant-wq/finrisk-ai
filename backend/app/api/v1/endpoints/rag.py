@@ -60,10 +60,10 @@ async def semantic_search(query_input: RAGQueryInput) -> RAGQueryResponse:
         )
         prompt = f"Context:\n{stuffed_context}\n\nQuestion: {query_input.query}"
 
-        # 3. Generation Phase via Groq Llama-3.1-8b-instant
+        # 3. Generation Phase via Groq Active Model
         try:
             llm_response = groq_client.chat.completions.create(
-                model="llama-3.1-8b-instant",
+                model="gpt-oss-20b",
                 messages=[
                     {"role": "system", "content": system_prompt},
                     {"role": "user", "content": prompt}
