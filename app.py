@@ -63,7 +63,7 @@ with st.sidebar:
     st.markdown("**Role:** AI/ML Developer — Finance Applications")
     st.markdown("**Institute:** iPEC Solutions Pvt. Ltd, Bangalore")
     st.markdown("**Built:** August 2026")
-    st.markdown("**Version:** `v1.0.0 Enterprise`")
+    st.markdown("**Version:** `v1.0.0 `")
     st.markdown("**LinkedIn:** [Pragya Pant](https://www.linkedin.com/in/pragyapant4827/)")
     st.markdown("**GitHub:** [pragya2pant-wq](https://github.com/pragya2pant-wq)")
     
@@ -369,15 +369,15 @@ with tab3:
 # ==========================================
 with tab4:
     st.header("🎯 Backend Model Evaluation & Performance Benchmarks")
-    st.caption("Validation metrics and statistical accuracy reports for the production XGBoost Credit Risk Model.")
+    st.caption("Synthetic dataset, 20,000-row test set, threshold 0.5. Scores are for the default class (class 1).")
     st.markdown("---")
     
     # 1. Metric Cards
     ev1, ev2, ev3, ev4 = st.columns(4)
-    ev1.metric("ROC-AUC Score", "0.88", delta="Production Grade")
-    ev2.metric("F1-Score", "0.82", delta="Balanced Performance")
-    ev3.metric("Precision", "0.84", delta="Low False Positive")
-    ev4.metric("Recall", "0.80", delta="High Risk Catch Rate")
+    ev1.metric("ROC-AUC Score", "0.9509")
+    ev2.metric("F1-Score", "0.42")
+    ev3.metric("Precision", "1.00")
+    ev4.metric("Recall", "0.27")
     
     st.markdown("---")
     st.subheader("📊 Validation Metrics Summary")
@@ -387,7 +387,7 @@ with tab4:
         import plotly.graph_objects as go
         
         bench_metrics = ["ROC-AUC", "Precision", "F1-Score", "Recall"]
-        bench_scores = [0.88, 0.84, 0.82, 0.80]
+        bench_scores = [0.9509, 1.00, 0.42, 0.27]
         bench_colors = ["#1f77b4", "#2ca02c", "#ff7f0e", "#d62728"]
         
         fig_benchmark = go.Figure(data=[
